@@ -56,6 +56,10 @@ The [Market Evidence Watch](guides/market-evidence-watch.md) is a GitHub Actions
 
 Current sources: Greenhouse, Ashby, Indeed Hiring Lab, LinkedIn Workforce Reports, and the U.S. Bureau of Labor Statistics. Each published statistic must include the source, date, sample, geography, and meaning of its denominator. **A board's observed hire rate is not your personal chance of getting hired.**
 
+## Hiring systems under the microscope
+
+[Explore the research initiative](evidence/hiring-systems-under-the-microscope.md): controlled, synthetic experiments on résumé parsing and automated screening, with measured findings separated from hypotheses. No real applications, fabricated ATS scores, or screening-evasion advice.
+
 ## AI subscription promotion watch
 
 The [AI Subscription Deal Watch](promos/ai-subscription-savings.md) includes a no-paywall savings checklist and a separate [daily GitHub Action](.github/workflows/ai-subscription-promo-watch.yml). It monitors **public official pages** from OpenAI, Perplexity, Anthropic/Claude, and PayPal. Newly linked pages and changed promotional language are queued for **human review** in a pull request. Nothing is automatically announced as verified, no offer is automatically redeemed, and account-only discounts cannot be observed. The first run records a baseline.
