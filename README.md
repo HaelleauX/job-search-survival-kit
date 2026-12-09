@@ -29,6 +29,7 @@ You can use every guide separately, but you do not need to work through everythi
 | Look for legitimate Premium giveaways/trials | [Premium for $0 guide](guides/linkedin-premium-for-free.md) |
 | Find AI subscription deals without getting burned | [AI subscription savings + deal watch](promos/ai-subscription-savings.md) |
 | Understand reported hiring-funnel conversion rates | [Hiring market numbers](evidence/hiring-market-numbers.md) |
+| Understand real research on hiring-AI bias and repeated rejection | [Stanford: Algorithmic hiring across employers](evidence/stanford-algorithmic-hiring-2026.md) |
 | Track my applications without obsessing | [Simple job-search tracker](templates/job-search-tracker.md) |
 | Check suspicious recruiters, pay-to-interview pitches, and job-search spending | [Scam & Spending Check](guides/job-search-scam-and-spending-check.md) |
 
